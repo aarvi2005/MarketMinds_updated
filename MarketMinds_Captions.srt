@@ -1,0 +1,66 @@
+1
+00:00:00,120 --> 00:00:06,588
+Most startups waste weeks juggling disconnected tools
+just to launch their brand. Meet MarketMinds Studio —
+
+2
+00:00:06,588 --> 00:00:09,550
+an all-in-one, security-hardened brand workspace.
+
+3
+00:00:10,077 --> 00:00:16,579
+Inside the Command Hub, your Brand Kit syncs your
+name, colors, and audience across five integrated
+
+4
+00:00:16,579 --> 00:00:19,337
+modules, alongside weekly growth missions.
+
+5
+00:00:19,837 --> 00:00:28,659
+Need a custom identity? In Logo Co-Pilot, drag shapes
+freely on the canvas to sculpt real 3D logos. Switch
+
+6
+00:00:28,659 --> 00:00:34,817
+between metallic, glass, or neon finishes, and export
+in OBJ, SVG, or PNG.
+
+7
+00:00:40,267 --> 00:00:46,356
+Next, launch a full responsive website across ten
+industry templates — from Beauty to SaaS — with your
+
+8
+00:00:46,356 --> 00:00:52,027
+live vector logo embedded. Visitors can submit
+inquiries directly into your built-in Leads CRM.
+
+9
+00:00:52,527 --> 00:00:59,323
+Stop guessing ad budgets. The Growth Engine calculates
+real acquisition cost, customer lifetime value,
+
+10
+00:00:59,323 --> 00:01:04,187
+break-even volume, and shows how a funnel lift
+multiplies monthly profit.
+
+11
+00:01:04,688 --> 00:01:10,719
+Generate SEO keywords, Google search snippets, and
+scroll-stopping hooks, then schedule them straight
+
+12
+00:01:10,719 --> 00:01:13,108
+onto your interactive Campaign Calendar.
+
+13
+00:01:13,767 --> 00:01:21,768
+And because trust matters, every storefront ships with
+CSP headers, XSS escaping, honeypot spam defense, and
+
+14
+00:01:21,768 --> 00:01:26,657
+an in-app Security Center. Try it live now at
+marketminds.baxa.in.
